@@ -3,6 +3,7 @@ let searchBtn = document.querySelector("#searchBtn");
 let profileSection = document.querySelector("#profileSection");
 let emptyState = document.querySelector("#emptyState");
 let searchForm = document.querySelector("#searchForm");
+let clearBtn = document.querySelector("#clearBtn");
 
 
 
@@ -13,7 +14,10 @@ async function searchUSer(username) {
 }
 
 
-
+clearBtn.addEventListener('click',(e)=>{
+  emptyState.classList.remove("hidden");
+  usernameInput.value="";
+})
 
 
 
